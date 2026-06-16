@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans', sans-serif;}
+.card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #eed8b7;
+    margin-bottom:20px;
+    transition:0.5s;
+}
+.card img:hover{
+    transform:scale(1.1) rotate(5deg);}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(45deg, #00ffb3, #009ea1, #1548ff);
+    }
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+.card {
+    background: #000000;
+    box-shadow: 0 8px 10px 0 rgba(220, 226, 189, 0.532), 0 6px 20px 0 rgb(255, 255, 255);
+    height: 600px;
+    border-radius: 20px;
+    padding: 20px;
+    width: 500px;}
+.card h1 {
+    color: #fff;
+    font-size: 1.6em;
+    margin-bottom: 20px;
+}
+.card h3 {
+    color: #bbffff;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+.card p {
+    color: #bbffff;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.buttons {
+    font-weight: bold;
+    margin-top: 50px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+.buttons a {
+    display:inline-block;
+    text-decoration:none;
+    color:#ffffff;
+    background-color:#159680;
+    padding:10px 20px;
+    border-radius:5px;
+    transition:background-color 0.3s ease;
+    transition:color 0.3s ease;
+    transition:0.5s;
+}
+.buttons a:hover { 
+    background-color:#ece170;
+    color:#000000;
+    transform:scale(1.1);
+}
